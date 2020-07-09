@@ -1,8 +1,8 @@
 * write up outline (ogi ) / Discuss the dataset/ describe the models used/ describe our results 
-* create website ( sean ) 
+* create website ( sean ) ( boilerplate done )
 * point one of tyler's domain names at site ( tyler ) 
-* clean all data into csv's and store on git ( done ? ) 
-* create visualizations of data in pandas ( adi, todd ) 
+* clean all data into csv's and store on git ( done )  
+* create visualizations of data in pandas ( adi, todd  ) - ( we made 4 on wed night ) 
 * clean up notebooks and create some more graphs in dataframe with matplotlib ( tejas ) 
 * compile outputs on git ( screenshots of graphs ) / readme somewhere with links to public tableau 
 *
